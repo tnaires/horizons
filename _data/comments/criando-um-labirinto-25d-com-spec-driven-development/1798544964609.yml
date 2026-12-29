@@ -1,0 +1,13 @@
+_id: e44f6330-037d-11f2-9750-1fc42bc6be7a
+name: Junwei
+message: >-
+  Excelente explicação prática do fluxo de quatro etapas do Spec-Driven
+  Development (Specify -> Plan -> Task -> Implement) aplicado a um motor de
+  labirinto 2.5D—quebrar a matemática de projeção/raycasting e colisão em
+  tarefas atômicas evita muito retrabalho com agentes de código. Uma dica útil
+  ao montar texturas retrô de baixa resolução para paredes em 2.5D (ou exportar
+  vídeos curtos de gameplay sem borrar as bordas dos pixels no navegador) é
+  passar os sprites base por um upscale espacial 4x limpo antes de gerar o atlas
+  WebP/PNG. (Transparência: trabalho no VideoEnhancer — nosso [upscaler de
+  imagem 4x gratuito no navegador](https://videoenhancer.app/image-upscaler)
+  ajuda a preparar texturas e capturas nítidas sem login).
